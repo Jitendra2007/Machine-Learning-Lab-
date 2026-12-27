@@ -1,15 +1,24 @@
-# Lab 1 — Data Acquisition, Exploration, and Statistical Analysis
+# Experiment 1 — Reg. No. `25EU04918`
 
-**Course:** `24CS386: Machine Learning Algorithms Lab (VI Semester)`
+- **Course:** 24CS386: Machine Learning Algorithms Lab (VI Semester)
+- **Google Colab (Executed, Python `/usr/bin/python3`, NumPy `2.4.6`):** [Open in Colab](https://colab.research.google.com/drive/1ZmukTw_Ml40-ifXnvpsYBM8rQLLKNUPy)
 
-| Roll No. | Notebook | Editable DOCX | Print-Ready PDF (20p Duplex) | Codes | Outputs & Plots |
-|---|---|---|---|---|---|
-| **`25EU04918`** | [`.ipynb`](25EU04918/Exp1_25EU04918.ipynb) | [`.docx`](25EU04918/Exp1_25EU04918_FINAL_20p_Duplex.docx) | [`.pdf`](25EU04918/Exp1_25EU04918_FINAL_20p_Duplex.pdf) | [`code/`](25EU04918/code/) | [`outputs/`](25EU04918/outputs/) |
-| **`24EU04226`** | [`.ipynb`](24EU04226/Exp1_24EU04226.ipynb) | [`.docx`](24EU04226/Exp1_24EU04226_FINAL_20p_Duplex.docx) | [`.pdf`](24EU04226/Exp1_24EU04226_FINAL_20p_Duplex.pdf) | [`code/`](24EU04226/code/) | [`outputs/`](24EU04226/outputs/) |
+## Files
+| File | Description |
+|---|---|
+| [`Exp1_25EU04918.ipynb`](Exp1_25EU04918.ipynb) | Executed Google Colab notebook (15/15 cells, 0 errors, 17 plots) |
+| [`Exp1_25EU04918_FINAL_20p_Duplex.docx`](Exp1_25EU04918_FINAL_20p_Duplex.docx) | Editable A4 Word lab record (20 pages / 10 sheets duplex) |
+| [`Exp1_25EU04918_FINAL_20p_Duplex.pdf`](Exp1_25EU04918_FINAL_20p_Duplex.pdf) | Print-ready A4 duplex PDF (light ink-saver Colab cards) |
+| [`code/`](code/) | Standalone Python scripts for Tasks 1–4 & Post-Lab |
+| [`outputs/console/`](outputs/console/) | 22 light ink-saver Colab console output screenshots |
+| [`outputs/plots/`](outputs/plots/) | 17 Matplotlib/Seaborn plots labeled `(25EU04918)` |
 
-## Tasks Covered
-1. **Task 1:** NumPy basics (arrays, matrix ops, random numbers, stats) & Pandas EDA on Titanic dataset
-2. **Task 2:** Descriptive statistics & species-wise `groupby` on Iris dataset
-3. **Task 3:** Univariate (5 plots) & multivariate (6 plots) visualizations on Iris dataset
-4. **Task 4:** Statistical insights, correlation matrix & feature ranking on Sonar dataset + Iris basic exploration
-5. **Post-Lab:** Complete Exploratory Data Analysis on Titanic CSV dataset
+## Sample Plot Previews
+
+| Iris Pair Plot | Sonar Correlation Matrix | Titanic Correlation Heatmap |
+| :---: | :---: | :---: |
+| ![Iris Pair Plot](outputs/plots/07_iris_pairplot.png) | ![Sonar Matrix](outputs/plots/12_sonar_correlation_matrix.png) | ![Titanic Heatmap](outputs/plots/17_titanic_correlation_heatmap.png) |
+
+| Survival by Gender | Survival by Passenger Class | Age Distribution |
+| :---: | :---: | :---: |
+| ![Survival Gender](outputs/plots/14_titanic_survival_by_gender.png) | ![Survival Class](outputs/plots/15_titanic_survival_by_pclass.png) | ![Age Dist](outputs/plots/16_titanic_age_distribution.png) |
